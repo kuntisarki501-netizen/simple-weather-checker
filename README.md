@@ -23,3 +23,19 @@ pip install -r requirements.txt
 3. Get a free API key from [OpenWeatherMap](https://openweathermap.org/api)
 
 4. Create a `.env` file in the project root and add your key:
+5. Run the script
+```bash
+python weather.py
+```
+
+## Example Output
+Weather in Kathmandu:
+Condition: light rain
+Temperature: 21°C (feels like 22°C)
+Humidity: 92%
+Wind speed: 0.58 m/s
+
+## Tech Stack
+- Python
+- OpenWeatherMap API
+- python-dotenv
